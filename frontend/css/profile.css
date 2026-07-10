@@ -1,0 +1,214 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+}
+
+/* Efek hover untuk card berita */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 15px;
+}
+
+.card-text {
+  font-size: 15px;
+  line-height: 1.8;        /* biar jarak antar baris enak dibaca */
+  color: #444;             /* abu-abu tua, lebih soft daripada hitam pekat */
+  text-align: justify;     /* rata kanan kiri */
+  margin-bottom: 1rem;     /* kasih jarak antar paragraf */
+}
+
+.card-text b {
+  color: #2e7d32;          /* teks bold hijau biar matching sama tema desa */
+}
+
+.card-text small {
+  display: block;
+  margin-top: 5px;
+  color: #777;             /* teks tambahan jadi lebih halus */
+}
+
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Efek hover untuk service card */
+.service-card {
+  background: #e0f2f1;
+  border-radius: 15px;
+  padding: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  background: #b2dfdb;
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 10px 20px rgba(0, 150, 136, 0.3);
+}
+
+/* Sambutan */
+.kades-img {
+  width: 160px;
+  height: auto;
+}
+
+/* Service Card */
+.service-card {
+  background: #e0f2f1;
+  border-radius: 15px;
+  padding: 25px;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.service-card:hover {
+  background: #b2dfdb;
+  transform: translateY(-5px);
+}
+
+/* Section Title */
+.section-title {
+  margin-top: 50px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #0e6d2dff;
+}
+
+/* Chart Container */
+.chart-container {
+  max-width: 400px;
+  margin: auto;
+  height: 300px;
+}
+
+/* Section Visi & Misi */
+.visi-misi {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin: 40px auto;
+  max-width: 1100px;
+  padding: 20px;
+}
+
+.visi-card, .misi-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 150, 136, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.visi-card:hover, .misi-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 150, 136, 0.35);
+}
+
+.visi-card h2, .misi-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00695c;
+}
+
+.misi-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.misi-card ul li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.misi-card ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #009688;
+  font-weight: bold;
+}
+
+.sejarah-section {
+  background-color: #f9fafb;
+}
+
+.sejarah-section .section-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #00695c;
+}
+
+.sejarah-section .card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.sejarah-section img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+
+
+/* Section Styling */
+.geografis-section {
+  background: linear-gradient(to bottom, #fdfdfd, #f9fafb);
+}
+
+.geografis-section .section-title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #00695c;
+}
+
+/* Card Style */
+.geografis-section .card {
+  border-radius: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.geografis-section .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+.geografis-section .card-title {
+  color: #1f2937;
+  font-size: 1.2rem;
+}
+
+/* Batas Desa */
+.batas-item {
+  background: #fef2f2;
+  border: 1px solid #fee2e2;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #00695c;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+}
+.batas-item span {
+  display: block;
+  font-weight: normal;
+  color: #374151;
+  margin-top: 3px;
+}
+
+/* Map */
+.map-frame {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #e5e7eb;
+}
+
+

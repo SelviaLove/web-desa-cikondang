@@ -1,0 +1,118 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(120deg, #26a69a, #80cbc4);
+  min-height: 80vh;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+}
+
+/* Efek hover untuk card berita */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 15px;
+}
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Efek hover untuk service card */
+.service-card {
+  background: #e0f2f1;
+  border-radius: 15px;
+  padding: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  background: #b2dfdb;
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 10px 20px rgba(0, 150, 136, 0.3);
+}
+
+
+/* Section Title */
+.section-title {
+  font-weight: 700;
+  color: #0c5a26ff;
+}
+
+/* Sambutan */
+.kades-img {
+  width: 160px;
+  height: auto;
+}
+
+/* Service Card */
+.service-card {
+  background: #e0f2f1;
+  border-radius: 15px;
+  padding: 25px;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.service-card:hover {
+  background: #b2dfdb;
+  transform: translateY(-5px);
+}
+
+/* Footer */
+.footer {
+  background: #004d40; /* hijau tua */
+  color: #fff;
+  padding: 50px 20px 0;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-col h4 {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #b2dfdb;
+}
+
+.footer-col p,
+.footer-col a,
+.footer-col ul li {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #e0f2f1;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: #80cbc4;
+}
+
+.footer-logo {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+.footer-bottom {
+  background: #00332c;
+  text-align: center;
+  margin-top: 30px;
+  padding: 15px;
+  font-size: 14px;
+  color: #b2dfdb;
+}
+

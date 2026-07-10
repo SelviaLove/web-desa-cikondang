@@ -1,0 +1,145 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  margin: 0;
+  padding: 0;
+}
+.login-container, .form-container, .dashboard {
+  width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h1, h2 {
+  text-align: center;
+}
+label {
+  display: block;
+  margin-top: 10px;
+}
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+button, .btn {
+  margin-top: 15px;
+  display: inline-block;
+  padding: 10px 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  text-align: center;
+}
+button:hover, .btn:hover {
+  background: #0056b3;
+}
+.error {
+  color: red;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.sidebar {
+  min-height: 100vh;
+  width: 260px;
+  background: linear-gradient(180deg, #198754, #146c43);
+  position: fixed; /* biar nempel di kiri */
+  top: 0;
+  left: 0;
+}
+
+    .sidebar h5 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-weight: bold;
+    }
+
+    .sidebar .nav-link {
+      color: #adb5bd;
+      padding: 12px 15px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      transition: all 0.3s;
+    }
+
+    .sidebar .nav-link:hover,
+    .sidebar .nav-link.active {
+      background: #2c3e50;
+      color: #fff;
+    }
+
+    .sidebar .logout {
+      background: #e74c3c;
+      border: none;
+      color: white;
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .sidebar .logout:hover {
+      background: #c0392b;
+    }
+
+    /* Konten */
+.content {
+  margin-left: 240px; /* supaya tidak ketimpa sidebar */
+  padding: 30px;
+  width: calc(100% - 240px); /* ini bikin full kanan */
+}
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.card h5 {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.card p {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.table thead {
+  background: #1e2a38;
+  color: white;
+}
+
+/* Samakan font dengan sidebar */
+.content-profile {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* sama dengan sidebar */
+    font-size: 14px; /* samakan ukuran */
+    color: #333; /* warna teks netral */
+    line-height: 1.6;
+}
+
+/* Judul utama (nama desa) bisa sedikit lebih besar */
+.content-profile h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111;
+}
+
+/* Label (alamat, kepala desa, deskripsi) */
+.content-profile strong {
+    font-size: 14px;
+    font-weight: 600;
+    color: #000;
+}
+
+
